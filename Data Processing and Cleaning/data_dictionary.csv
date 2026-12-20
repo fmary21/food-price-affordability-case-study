@@ -1,0 +1,17 @@
+indicator_key,category,indicator,unit
+undernourishment_pct,Health outcome,Prevalence of undernourishment,% of population
+pct_unable_to_afford_healthy_diet,Affordability,Population unable to afford a healthy diet,% of population
+cost_healthy_diet_ppp_usd_day,Affordability,Cost of a healthy diet,PPP USD per person per day
+cost_yoy_growth_pct,Affordability,Year-on-year growth in diet cost (derived),%
+cost_change_since_2017_pct,Affordability,Cumulative change in diet cost since 2017 (derived),%
+daily_cost_as_pct_of_gdp_pc_daily,Affordability,Diet cost as share of daily GDP per capita (derived),%
+inflation_cpi_pct,Driver,Consumer price inflation,% annual
+food_price_anomalies_ifpa,Driver,Indicator of Food Price Anomalies (IFPA),index
+unemployment_rate_pct,Driver,Unemployment rate,% of labour force
+gdp_per_capita_ppp,Driver,GDP per capita (PPP); 2023-24 missing in source,PPP USD
+employment_agriculture_pct,Structure,Employment in agriculture,% of employment
+employment_industry_pct,Structure,Employment in industry,% of employment
+employment_services_pct,Structure,Employment in services,% of employment
+adults_overweight_pct,Health outcome,Adults who are overweight,% of adults
+population_growth_pct,Structure,Population growth rate,% annual
+daily_calories_per_capita,Health outcome,Daily calorie supply per capita,kcal
